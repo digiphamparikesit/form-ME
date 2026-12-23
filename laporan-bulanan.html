@@ -158,8 +158,9 @@
           <p class="page-subtitle">Rekapitulasi matriks kejadian per pasien</p>
         </div>
         <div class="page-actions">
-          <button class="btn btn-outline" onclick="window.print()">🖨️ Cetak / PDF</button>
-        </div>
+        <button class="btn btn-outline" onclick="exportExcel()">📊 Excel</button>
+        <button class="btn btn-outline" onclick="window.print()">🖨️ Cetak / PDF</button>
+       </div>
       </div>
 
       <!-- Filter Bar -->
@@ -221,5 +222,7 @@
   <script src="assets/js/utils.js"></script>
   <script src="assets/js/layout.js"></script>
   <script src="assets/js/laporan-bulanan.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+  <script src="assets/js/export-excel.js"></script>
 </body>
 </html>
